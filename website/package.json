@@ -11,9 +11,9 @@
   },
   "dependencies": {
     "@docusaurus/core": "3.4.0",
-    "@docusaurus/plugin-ideal-image": "3.4.0",
-    "@docusaurus/preset-classic": "3.4.0",
-    "@docusaurus/theme-search-algolia": "3.4.0",
+    "@docusaurus/plugin-ideal-image": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@docusaurus/theme-search-algolia": "3.10.2",
     "@mdx-js/react": "^3.0.1",
     "@monaco-editor/react": "^4.4.6",
     "@stoplight/elements": "^7.7.17",
@@ -81,7 +81,7 @@
     "svg-inline-loader": "^0.8.2",
     "tty-browserify": "0.0.1",
     "webpack": "^5.75.0",
-    "webpack-dev-server": "^4.11.1"
+    "webpack-dev-server": "^6.0.0"
   },
   "jest": {
     "transform": {
